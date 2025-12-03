@@ -47,6 +47,12 @@ function Footer() {
                     </ul>
                 </div>
             </div>
+            <div class="footer-links-external" style="padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, 0.2); margin-top: 20px; text-align: center;">
+                <a href="https://carbondesk-live.vercel.app/" target="_blank" rel="noopener noreferrer" 
+                   style="color: #40916C; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                    Try Sustain360 Beta Platform →
+                </a>
+            </div>
             <div class="footer-bottom">
                 <span class="footer-copyright">© 2025 All Rights Reserved.</span>
                 <div class="footer-brand">

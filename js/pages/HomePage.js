@@ -31,12 +31,12 @@ function HomePage() {
                 <div class="about-text">
                     <h3>NatureMark Systems</h3>
                     <p>At NMS, we combine AI, IoT, and smart data analytics to help companies achieve ESG compliance, reduce carbon footprints, and transform environmental impact into a competitive advantage.</p>
-                    <div class="watch-video">
+                    <a href="https://www.youtube.com/@NatureMarkSystems" target="_blank" rel="noopener noreferrer" class="watch-video" style="text-decoration: none; color: inherit;">
                         <div class="play-btn">
                             ${playIconSVG}
                         </div>
                         <span>Find out how our company was founded and grow. <strong>Watch video.</strong></span>
-                    </div>
+                    </a>
                 </div>
                 <div class="about-image" style="width: 450px; height: 450px; border-radius: 8px; overflow: hidden;">
                     <img src="images/about-illustration.svg" alt="About NatureMark" class="img-contain" 
@@ -67,9 +67,10 @@ function HomePage() {
                 <div class="product-card">
                     <div class="product-image" style="position: relative;">
                         <img src="images/product-sustain360.jpg" alt="Sustain360" class="img-cover" onerror="this.style.display='none'">
-                        <div class="video-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                        <a href="https://www.youtube.com/@NatureMarkSystems" target="_blank" rel="noopener noreferrer" 
+                           class="video-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-decoration: none;">
                             ${playIconWhiteSVG}
-                        </div>
+                        </a>
                     </div>
                     <div class="product-info">
                         <h3>Sustain360</h3>
@@ -82,9 +83,10 @@ function HomePage() {
                 <div class="product-card">
                     <div class="product-image" style="background: #2D6A4F; position: relative;">
                         <img src="images/product-arbortag.jpg" alt="ArborTag" class="img-cover" onerror="this.style.display='none'">
-                        <div class="video-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);">
+                        <a href="https://youtu.be/p0iGDVh6q2o?si=XZzmMNdQMCYyyffT" target="_blank" rel="noopener noreferrer" 
+                           class="video-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-decoration: none;">
                             ${playIconWhiteSVG}
-                        </div>
+                        </a>
                     </div>
                     <div class="product-info">
                         <h3>ArborTag</h3>

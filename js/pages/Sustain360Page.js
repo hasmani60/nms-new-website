@@ -19,14 +19,15 @@ function Sustain360Page() {
             <h1>Sustain360</h1>
             <p class="tagline">Enterprise Carbon Intelligence Platform</p>
             <div class="product-hero-buttons">
-                <a href="#" class="btn btn-outline" style="border-color: #1B4332; color: #1B4332;">Get in Touch</a>
-                <a href="#" class="btn btn-primary">View Demo</a>
+                <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-outline" style="border-color: #1B4332; color: #1B4332;">Get in Touch</a>
+                <a href="https://sustain360.naturemarksystems.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Demo</a>
             </div>
-            <div class="product-video" style="background: url('images/sustain360-video-thumb.jpg') center/cover no-repeat, #333;">
+            <a href="https://www.youtube.com/@NatureMarkSystems" target="_blank" rel="noopener noreferrer" 
+               class="product-video" style="background: url('images/sustain360-video-thumb.jpg') center/cover no-repeat, #333; text-decoration: none;">
                 <div class="video-play">
                     ${playIconLargeSVG}
                 </div>
-            </div>
+            </a>
         </section>
 
         <!-- Section Navigation -->

@@ -19,14 +19,15 @@ function ArborTagPage() {
             <h1>ArborTag</h1>
             <p class="tagline">Measure. Monitor. Sustain</p>
             <div class="product-hero-buttons">
-                <a href="#" class="btn btn-outline" style="border-color: #1B4332; color: #1B4332;">Get in Touch</a>
-                <a href="#" class="btn btn-primary">View Demo</a>
+                <a href="#" onclick="navigateTo('contact'); return false;" class="btn btn-outline" style="border-color: #1B4332; color: #1B4332;">Get in Touch</a>
+                <a href="https://youtu.be/p0iGDVh6q2o?si=XZzmMNdQMCYyyffT" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Demo</a>
             </div>
-            <div class="product-video" style="background: url('images/arbortag-video-thumb.jpg') center/cover no-repeat, #333;">
+            <a href="https://youtu.be/p0iGDVh6q2o?si=XZzmMNdQMCYyyffT" target="_blank" rel="noopener noreferrer" 
+               class="product-video" style="background: url('images/arbortag-video-thumb.jpg') center/cover no-repeat, #333; text-decoration: none;">
                 <div class="video-play">
                     ${playIconLargeSVG}
                 </div>
-            </div>
+            </a>
         </section>
 
         <!-- Section Navigation -->

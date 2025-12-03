@@ -43,11 +43,12 @@ function AboutPage() {
 
         <!-- Video Section -->
         <section class="video-section">
-            <div class="video-container" style="background: url('images/video-thumbnail.jpg') center/cover no-repeat, #333;">
+            <a href="https://www.youtube.com/@NatureMarkSystems" target="_blank" rel="noopener noreferrer" 
+               class="video-container" style="background: url('images/video-thumbnail.jpg') center/cover no-repeat, #333; text-decoration: none;">
                 <div class="video-play">
                     ${playIconLargeSVG}
                 </div>
-            </div>
+            </a>
         </section>
 
         <!-- Team Section -->
