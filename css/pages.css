@@ -356,13 +356,13 @@
     justify-content: center;
 }
 
-/* Section Navigation */
+/* Section Navigation - Simple sidebar style matching reference */
 .section-nav {
-    position: fixed;
+    position: absolute;
     left: 30px;
-    top: 50%;
-    transform: translateY(-50%);
-    z-index: 100;
+    top: 0;
+    z-index: 50;
+    padding-top: 40px;
 }
 
 .section-nav ul {
@@ -370,23 +370,70 @@
 }
 
 .section-nav li {
-    font-size: var(--text-xs);
-    color: var(--text-gray);
-    margin-bottom: 20px;
+    font-size: var(--text-lg);
+    color: var(--text-light);
+    margin-bottom: 24px;
     cursor: pointer;
     transition: color var(--transition-normal);
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    line-height: 1.4;
 }
 
-.section-nav li:hover,
-.section-nav li.active {
+.section-nav li:last-child {
+    margin-bottom: 0;
+}
+
+.section-nav li:hover {
     color: var(--primary-green);
+}
+
+.section-nav li.active {
+    color: var(--text-dark);
     font-weight: var(--font-medium);
 }
 
 .section-nav li span {
     color: var(--primary-green);
     font-weight: var(--font-semibold);
-    margin-right: var(--spacing-xs);
+    min-width: 18px;
+}
+
+/* Wrapper for pages with section navigation */
+.page-with-nav {
+    position: relative;
+    padding-left: 180px;
+}
+
+.page-with-nav .section-nav {
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 150px;
+}
+
+/* Make section nav sticky while scrolling within content area */
+.section-nav.sticky {
+    position: fixed;
+    top: 100px;
+}
+
+/* Adjust sections inside page-with-nav */
+.page-with-nav .content-section {
+    padding-left: 60px;
+}
+
+.page-with-nav .solution-section {
+    padding-left: 60px;
+}
+
+.page-with-nav .why-section {
+    padding-left: 60px;
+}
+
+.page-with-nav .results-section {
+    padding-left: 60px;
 }
 
 /* ===== CONTACT PAGE ===== */
