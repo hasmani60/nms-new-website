@@ -30,6 +30,82 @@ const teamMembers = [
     }
 ];
 
+// Clients Data with Testimonials
+const clientsData = [
+    {
+        id: 1,
+        name: 'Tata Motors',
+        logo: 'images/client-1.png',
+        person: 'Rajesh Kumar',
+        role: 'Sustainability Head',
+        image: 'images/client-1.png',
+        testimonial: 'NatureMark Systems has been instrumental in helping us track and verify our tree plantation initiatives across multiple sites. Their ArborTag solution provides the accuracy we need for credible carbon offset claims.'
+    },
+    {
+        id: 2,
+        name: 'Infosys',
+        logo: 'images/client-2.png',
+        person: 'Priya Sharma',
+        role: 'ESG Director',
+        image: 'images/client-2.png',
+        testimonial: 'Sustain360 transformed how we approach carbon accounting. The platform made our BRSR reporting seamless and gave us clear visibility into our Scope 3 emissions.'
+    },
+    {
+        id: 3,
+        name: 'Mahindra Group',
+        logo: 'images/client-3.png',
+        person: 'Vikram Mehta',
+        role: 'Chief Sustainability Officer',
+        image: 'images/client-3.png',
+        testimonial: 'The team at NatureMark truly understands the challenges of enterprise sustainability. Their solutions are practical, data-driven, and aligned with global standards.'
+    },
+    {
+        id: 4,
+        name: 'Wipro',
+        logo: 'images/client-4.png',
+        person: 'Anita Desai',
+        role: 'Environmental Compliance Manager',
+        image: 'images/client-4.png',
+        testimonial: 'Working with NatureMark has accelerated our Net Zero journey. Their AI-powered analytics helped us identify reduction opportunities we had overlooked.'
+    },
+    {
+        id: 5,
+        name: 'L&T',
+        logo: 'images/client-5.png',
+        person: 'Suresh Nair',
+        role: 'VP Operations',
+        image: 'images/client-5.png',
+        testimonial: 'ArborTag gave us complete visibility into our afforestation projects. The geo-tagging and growth tracking features are exactly what we needed for transparent reporting.'
+    },
+    {
+        id: 6,
+        name: 'Reliance Industries',
+        logo: 'images/client-6.png',
+        person: 'Meera Patel',
+        role: 'Sustainability Lead',
+        image: 'images/testimonial-reliance.jpg',
+        testimonial: 'NatureMark\'s comprehensive approach to carbon intelligence has been invaluable. Their platform integrates seamlessly with our existing systems.'
+    },
+    {
+        id: 7,
+        name: 'Adani Group',
+        logo: 'images/client-7.png',
+        person: 'Karthik Rao',
+        role: 'Climate Strategy Director',
+        image: 'images/testimonial-adani.jpg',
+        testimonial: 'The depth of analytics in Sustain360 is impressive. It has become central to our climate strategy and stakeholder communications.'
+    },
+    {
+        id: 8,
+        name: 'JSW Steel',
+        logo: 'images/client-8.png',
+        person: 'Deepa Iyer',
+        role: 'Head of ESG Reporting',
+        image: 'images/testimonial-jsw.jpg',
+        testimonial: 'From measurement to reporting, NatureMark has simplified our entire sustainability workflow. Their support team is exceptional.'
+    }
+];
+
 // Contact Page FAQ Data
 const faqData = [
     {

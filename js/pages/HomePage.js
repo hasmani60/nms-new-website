@@ -7,6 +7,8 @@
  * @returns {string} HTML string for home page
  */
 function HomePage() {
+    const activeClient = clientsData[getActiveClient()];
+    
     return `
         ${Header()}
         
@@ -96,30 +98,37 @@ function HomePage() {
         <!-- Testimonials Section -->
         <section class="testimonials-section">
             <div class="testimonial-container">
-                <div class="testimonial-image">
-                    <img src="images/testimonial-person.jpg" alt="Testimonial" class="img-cover" 
+                <div class="testimonial-image" id="testimonial-image">
+                    <img src="${activeClient.image}" alt="${activeClient.name}" class="img-cover" 
                          onerror="this.parentElement.classList.add('illustration')">
                 </div>
                 <div class="testimonial-content">
                     <div class="quote-icon">"</div>
-                    <div class="testimonial-text">
-                        <p>Testimonial content placeholder - Client feedback about NatureMark Systems' services and impact on their sustainability journey.</p>
+                    <div class="testimonial-text" id="testimonial-text">
+                        <p>"${activeClient.testimonial}"</p>
+                    </div>
+                    <div class="testimonial-person" id="testimonial-person">
+                        <strong>${activeClient.person}</strong>
+                        <span>${activeClient.role}, ${activeClient.name}</span>
                     </div>
                 </div>
             </div>
             <div class="testimonial-nav">
-                <div class="nav-arrow prev">←</div>
-                <div class="nav-arrow next">→</div>
+                <div class="nav-arrow prev" onclick="prevTestimonial()">←</div>
+                <div class="nav-arrow next" onclick="nextTestimonial()">→</div>
             </div>
         </section>
 
         <!-- Clients Section -->
         <section class="clients-section">
             <h2>Our Clients</h2>
+            <p class="clients-subtitle">Click on a client to see their testimonial</p>
             <div class="clients-grid">
-                ${[1,2,3,4,5,6,7,8].map(i => `
-                    <div class="client-logo">
-                        <img src="images/client-${i}.png" alt="Client ${i}" onerror="this.style.display='none'">
+                ${clientsData.map((client, index) => `
+                    <div class="client-logo ${index === getActiveClient() ? 'active' : ''}" 
+                         onclick="selectClient(${index})" 
+                         title="${client.name}">
+                        <img src="${client.logo}" alt="${client.name}" onerror="this.parentElement.innerHTML='<span>${client.name}</span>'">
                     </div>
                 `).join('')}
             </div>
