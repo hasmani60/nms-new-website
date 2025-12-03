@@ -49,12 +49,13 @@
     display: inline-flex;
     align-items: center;
     gap: var(--spacing-xs);
-    padding: 10px 20px;
+    padding: 14px 28px;
     border: 1px solid var(--text-dark);
     border-radius: var(--radius-sm);
     text-decoration: none;
     color: var(--text-dark);
-    font-size: var(--text-sm);
+    font-size: var(--text-base);
+    font-weight: var(--font-medium);
     transition: all var(--transition-normal);
 }
 
@@ -76,9 +77,57 @@
     font-size: var(--text-sm);
 }
 
+/* ===== VIDEO PLAY BUTTONS - ENLARGED TO MATCH PDF DESIGN ===== */
+.video-play-btn {
+    width: 90px;
+    height: 90px;
+    background: #FF0000;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 20px rgba(255, 0, 0, 0.3);
+}
+
+.video-play-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(255, 0, 0, 0.4);
+}
+
+.video-play-btn svg {
+    width: 36px;
+    height: 36px;
+}
+
+/* Video play button in product videos (hero sections) */
+.video-play {
+    width: 90px;
+    height: 90px;
+    background: #FF0000;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    box-shadow: 0 4px 20px rgba(255, 0, 0, 0.3);
+}
+
+.video-play:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(255, 0, 0, 0.4);
+}
+
+.video-play svg {
+    width: 36px;
+    height: 36px;
+}
+
 /* ===== CARDS ===== */
 .product-card {
-    width: 280px;
+    width: 420px;
     border-radius: var(--radius-xl);
     overflow: hidden;
     box-shadow: var(--shadow-md);
@@ -86,40 +135,36 @@
 }
 
 .product-image {
-    height: 200px;
+    height: 320px;
     background: var(--primary-green);
     position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .product-info {
-    padding: var(--spacing-md);
+    padding: var(--spacing-lg);
     text-align: center;
 }
 
 .product-info h3 {
-    font-size: var(--text-2xl);
+    font-size: var(--text-3xl);
     font-weight: var(--font-semibold);
     margin-bottom: var(--spacing-xs);
 }
 
 .product-info p {
-    font-size: var(--text-sm);
+    font-size: var(--text-lg);
     color: var(--text-gray);
-    margin-bottom: 20px;
-}
-
-.video-play-btn {
-    width: 60px;
-    height: 60px;
-    background: #FF0000;
-    border-radius: var(--radius-lg);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
+    margin-bottom: 24px;
 }
 
 /* Way Cards */
@@ -547,4 +592,41 @@
     width: 100%;
     height: auto;
     object-fit: contain;
+}
+
+/* ===== HERO VIDEO PLACEHOLDER ===== */
+/* This creates the video placeholder with decorative pattern as seen in PDF */
+.hero-video-placeholder {
+    position: relative;
+    width: 400px;
+    height: 280px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-video-placeholder::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 10px,
+            rgba(27, 67, 50, 0.1) 10px,
+            rgba(27, 67, 50, 0.1) 12px
+        );
+    pointer-events: none;
+}
+
+.hero-video-placeholder .video-play-btn {
+    position: relative;
+    z-index: 2;
 }

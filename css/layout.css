@@ -2,6 +2,33 @@
    NatureMark Systems - Layout Styles
    =========================================== */
 
+/* ===== GLOBAL PAGE WRAPPER WITH DECORATIVE BACKGROUND ===== */
+#app {
+    position: relative;
+    min-height: 100vh;
+}
+
+#app::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background-image: url('../images/background-pattern.svg'), url('../images/background-pattern.svg');
+    background-repeat: no-repeat, no-repeat;
+    background-position: right top, right bottom;
+    background-size: 100% 50%, 100% 50%;
+    opacity: 100;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#app > * {
+    position: relative;
+    z-index: 1;
+}
+
 /* ===== HEADER ===== */
 .header {
     display: flex;
@@ -123,8 +150,10 @@
     background-position: center;
     display: flex;
     align-items: center;
+    justify-content: space-between;
     padding: 0 var(--spacing-xl);
     color: var(--white);
+    overflow: hidden;
 }
 
 .hero-section::before {
@@ -143,8 +172,29 @@
     z-index: 2;
 }
 
+/* Decorative diagonal pattern for hero section (right side) */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: 
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 15px,
+            rgba(255, 255, 255, 0.03) 15px,
+            rgba(255, 255, 255, 0.03) 17px
+        );
+    z-index: 2;
+    pointer-events: none;
+}
+
 .hero-content {
-    max-width: 600px;
+    max-width: 550px;
+    flex: 1;
 }
 
 .hero-content h1 {
@@ -166,6 +216,39 @@
     gap: var(--spacing-sm);
 }
 
+/* Hero Video Placeholder - matching PDF design */
+.hero-video-container {
+    flex: 0 0 auto;
+    width: 380px;
+    height: 260px;
+    background: rgba(200, 200, 200, 0.3);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin-right: 40px;
+}
+
+.hero-video-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            -45deg,
+            transparent,
+            transparent 8px,
+            rgba(27, 67, 50, 0.08) 8px,
+            rgba(27, 67, 50, 0.08) 10px
+        );
+    pointer-events: none;
+}
+
 /* ===== SECTION STYLES ===== */
 .section-title {
     font-size: var(--text-5xl);
@@ -184,6 +267,7 @@
 .about-section {
     padding: var(--spacing-xxl) var(--spacing-xl);
     text-align: center;
+    position: relative;
 }
 
 .about-content {
@@ -248,6 +332,7 @@
     padding: var(--spacing-xl);
     text-align: center;
     background: var(--white);
+    position: relative;
 }
 
 .accreditations-section h2 {
@@ -289,13 +374,15 @@
 .products-section {
     padding: var(--spacing-xxl) var(--spacing-xl);
     text-align: center;
+    position: relative;
 }
 
 .products-grid {
     display: flex;
     justify-content: center;
-    gap: var(--spacing-lg);
+    gap: 60px;
     margin-top: var(--spacing-lg);
+    flex-wrap: wrap;
 }
 
 /* Testimonials Section */
@@ -304,6 +391,27 @@
     padding: var(--spacing-xxl) var(--spacing-xl);
     color: var(--white);
     border-radius: var(--radius-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative pattern for testimonials */
+.testimonials-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 30px,
+            rgba(255, 255, 255, 0.02) 30px,
+            rgba(255, 255, 255, 0.02) 32px
+        );
+    pointer-events: none;
 }
 
 .testimonial-container {
@@ -313,6 +421,8 @@
     gap: var(--spacing-lg);
     max-width: 900px;
     margin: 0 auto;
+    position: relative;
+    z-index: 1;
 }
 
 .testimonial-image {
@@ -353,6 +463,8 @@
     justify-content: center;
     gap: var(--spacing-sm);
     margin-top: 30px;
+    position: relative;
+    z-index: 1;
 }
 
 /* Clients Section */
@@ -360,6 +472,7 @@
     background: var(--bg-cream);
     padding: var(--spacing-xl);
     text-align: center;
+    position: relative;
 }
 
 .clients-section h2 {
@@ -392,6 +505,7 @@
 /* Content Sections */
 .content-section {
     padding: var(--spacing-xxl) 120px;
+    position: relative;
 }
 
 .content-section.alt {
@@ -467,6 +581,7 @@
 /* More Ways Section */
 .more-ways-section {
     padding: var(--spacing-xxl) var(--spacing-xl);
+    position: relative;
 }
 
 .more-ways-section h2 {
@@ -482,6 +597,7 @@
 /* Results Section */
 .results-section {
     padding: var(--spacing-xxl) 120px;
+    position: relative;
 }
 
 .results-section h2 {
@@ -493,6 +609,7 @@
 /* Solution Section */
 .solution-section {
     padding: var(--spacing-xxl) 120px;
+    position: relative;
 }
 
 .solution-content {
@@ -561,6 +678,7 @@
 .why-section {
     padding: var(--spacing-xxl) 120px;
     background: var(--white);
+    position: relative;
 }
 
 .why-image img {

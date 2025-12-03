@@ -2,7 +2,7 @@
    NatureMark Systems - CSS Variables & Base
    =========================================== */
 
-:root {
+   :root {
     /* Brand Colors */
     --primary-green: #1B4332;
     --dark-green: #0D2818;
@@ -82,6 +82,58 @@ body {
     background-color: var(--white);
     color: var(--text-dark);
     line-height: 1.6;
+}
+
+/* ===== GLOBAL DECORATIVE BACKGROUND PATTERN ===== */
+/* This creates the diagonal lines pattern visible in the design */
+.page-background {
+    position: relative;
+}
+
+.page-background::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 40px,
+            rgba(27, 67, 50, 0.02) 40px,
+            rgba(27, 67, 50, 0.02) 42px
+        ),
+        repeating-linear-gradient(
+            -45deg,
+            transparent,
+            transparent 40px,
+            rgba(27, 67, 50, 0.02) 40px,
+            rgba(27, 67, 50, 0.02) 42px
+        );
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* SVG Background Pattern - Use this class when you have the SVG file */
+.svg-background {
+    position: relative;
+}
+
+.svg-background::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('../images/background-pattern.svg');
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: -1;
 }
 
 /* Utility Classes */

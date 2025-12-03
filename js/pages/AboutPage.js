@@ -17,28 +17,30 @@ function AboutPage() {
             <p class="about-hero-subtitle">Our goal is clear to make sustainability not just a promise, but a practical and profitable pathway for every organization.</p>
         </section>
 
-        <!-- Story Section -->
-        <section class="about-story" style="position: relative;">
-            <div class="story-illustration" style="width: 200px; height: 200px; border-radius: 8px; overflow: hidden;">
-                <img src="images/illustration-team-1.png" alt="Team Illustration" class="img-contain" 
-                     onerror="this.parentElement.innerHTML='<div class=\\'illustration\\' style=\\'width:100%;height:100%\\'><span>illustration-team-1.png</span></div>'">
-            </div>
-            <div class="story-content">
-                <p>Our journey began with the development of <strong>ArborTag</strong>. From there, we recognized that sustainability extends beyond ecosystems it's central to every business operation.</p>
-            </div>
-            <div class="story-illustration" style="width: 200px; height: 200px; margin-left: auto; border-radius: 8px; overflow: hidden;">
-                <img src="images/illustration-team-2.png" alt="Team Illustration" class="img-contain" 
-                     onerror="this.parentElement.innerHTML='<div class=\\'illustration\\' style=\\'width:100%;height:100%\\'><span>illustration-team-2.png</span></div>'">
+        <!-- Story Section 1 - Illustration Left -->
+        <section class="about-story-section">
+            <div class="about-story-row">
+                <div class="story-illustration-large">
+                    <img src="images/illustration-team-1.png" alt="Team Illustration" class="img-contain" 
+                         onerror="this.parentElement.classList.add('illustration')">
+                </div>
+                <div class="story-text-right">
+                    <p>Our journey began with the development of <strong>ArborTag</strong>. From there, we recognized that sustainability extends beyond ecosystems it's central to every business operation.</p>
+                </div>
             </div>
         </section>
 
-        <!-- Sustain360 Story -->
-        <section style="padding: 40px 60px; position: relative;">
-            <p style="max-width: 600px; font-size: 25px; color: #666; line-height: 1.8;">
-                That realization gave birth to <strong style="color: #1B4332;">Sustain360</strong>. 
-                It converts raw environmental data into actionable insights empowering companies to make informed decisions, 
-                meet ESG goals, and communicate their sustainability performance to stakeholders transparently.
-            </p>
+        <!-- Story Section 2 - Text Left, Illustration Right -->
+        <section class="about-story-section">
+            <div class="about-story-row reverse">
+                <div class="story-text-left">
+                    <p>That realization gave birth to <strong>Sustain360</strong>. It converts raw environmental data into actionable insights empowering companies to make informed decisions, meet ESG goals, and communicate their sustainability performance to stakeholders transparently.</p>
+                </div>
+                <div class="story-illustration-large">
+                    <img src="images/illustration-team-2.png" alt="Team Illustration" class="img-contain" 
+                         onerror="this.parentElement.classList.add('illustration')">
+                </div>
+            </div>
         </section>
 
         <!-- Video Section -->

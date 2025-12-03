@@ -5,7 +5,7 @@
 // Current page state
 let currentPage = 'home';
 
-// Team carousel state
+// Team carousel state - Start with first team member (Ali Abbas Khan)
 let currentTeamMember = 0;
 
 // Active client testimonial state
